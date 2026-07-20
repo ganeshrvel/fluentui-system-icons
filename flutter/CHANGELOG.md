@@ -1,0 +1,1 @@
+## [1.1.179] - Complete change log present here https://github.com/microsoft/fluentui-system-icons/tags

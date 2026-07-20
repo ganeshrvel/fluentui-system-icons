@@ -1,0 +1,17 @@
+{
+  "name": "fluent-system-icons",
+  "private": true,
+  "workspaces": [
+    "packages/*",
+    "importer"
+  ],
+  "description": "Lean, lightweight Flutter package for Microsoft's Fluent System Icons.",
+  "version": "1.0.0",
+  "main": "index.js",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ganeshrvel/fluentui-system-icons.git"
+  },
+  "homepage": "https://github.com/ganeshrvel/fluentui-system-icons#readme",
+  "license": "MIT"
+}
