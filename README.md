@@ -96,9 +96,11 @@ npm run
 
 Our [build pipeline](https://github.com/microsoft/fluentui-system-icons/actions) runs `deploy:android` and `deploy:ios` to create the libraries. The build definitions are located in `.github/workflows/`.
 
-## Demo apps
+## Demo
 
-You can build and run the demo apps following the steps below.
+- Demo url: https://fluent-icons-flutter.ganeshrnet.workers.dev
+
+You can also build and run the demo apps following the steps below.
 
 ### Android
 
